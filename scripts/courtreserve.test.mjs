@@ -9,6 +9,7 @@ import {
 const origin = "https://mobileapp.courtreserve.com";
 const reservationUrl = `${origin}/Online/Events/Details/10117?resId=60062582`;
 const seriesUrl = `${origin}/Online/Events/Details/10117/8LJEBET10117112`;
+const eventReservationUrl = `${origin}/Online/Events/Details/10117/2294461?resId=62907433`;
 const names = Array.from({ length: 9 }, (_, index) => `Player ${index + 1}`);
 const details = (content = "") =>
   `<div data-testid="details-container"><h4 data-testid="event-name">League</h4>${content}</div>`;
@@ -32,6 +33,16 @@ test("constructs same-origin endpoints for reservation and event-code URLs", () 
     courtReserveDetailsEndpoint(`${reservationUrl}&tracking=example`),
     courtReserveDetailsEndpoint(reservationUrl)
   );
+  assert.equal(
+    courtReserveDetailsEndpoint(eventReservationUrl),
+    `${origin}/Online/EventsApi/ApiDetails?id=10117&resId=62907433&ajaxCall=true`
+  );
+  assert.equal(
+    courtReserveDetailsEndpoint(
+      `${origin}/Online/Events/Details/10117/2294461/?resId=62907433&tracking=example`
+    ),
+    courtReserveDetailsEndpoint(eventReservationUrl)
+  );
 });
 
 test("rejects unsupported hosts, paths and missing or ambiguous identifiers", () => {
@@ -44,6 +55,9 @@ test("rejects unsupported hosts, paths and missing or ambiguous identifiers", ()
     `${origin}/Online/Events/Details/10117?resId=`,
     `${origin}/Online/Events/Details/10117?resId=invalid`,
     `${reservationUrl}&resId=123`,
+    `${eventReservationUrl}&resId=123`,
+    eventReservationUrl.replace("62907433", ""),
+    eventReservationUrl.replace("62907433", "invalid"),
     `${seriesUrl}?resId=123`,
     `${origin}/Online/Portal/Index/10117?resId=123`,
   ]) {
@@ -101,7 +115,7 @@ test("rejects missing tables, counts and malformed registrant rows", () => {
 });
 
 test("establishes a session and sends cookies, Referer and a shared abort signal", async () => {
-  for (const url of [reservationUrl, seriesUrl]) {
+  for (const url of [reservationUrl, seriesUrl, eventReservationUrl]) {
     const calls = [];
     const result = await fetchCourtReserveRegistrants(url, "event-date", {
       fetchImpl: async (target, options) => {

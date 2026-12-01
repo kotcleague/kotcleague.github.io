@@ -14,9 +14,11 @@ export function courtReserveDetailsEndpoint(value) {
     url.username ||
     url.password ||
     !match ||
-    (match[2]
-      ? reservationIds.length !== 0
-      : reservationIds.length !== 1 || !/^\d+$/.test(reservationIds[0]))
+    (reservationIds.length === 0
+      ? !match[2]
+      : reservationIds.length !== 1 ||
+        !/^\d+$/.test(reservationIds[0]) ||
+        (match[2] && !/^\d+$/.test(match[2])))
   ) {
     throw new Error(`Unsupported Court Reserve event URL: ${value}`);
   }
@@ -24,8 +26,8 @@ export function courtReserveDetailsEndpoint(value) {
   const endpoint = new URL("/Online/EventsApi/ApiDetails", url.origin);
   endpoint.searchParams.set("id", match[1]);
   endpoint.searchParams.set(
-    match[2] ? "number" : "resId",
-    match[2] ?? reservationIds[0]
+    reservationIds.length ? "resId" : "number",
+    reservationIds[0] ?? match[2]
   );
   endpoint.searchParams.set("ajaxCall", "true");
   return endpoint.href;

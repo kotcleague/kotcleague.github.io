@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-24T06:02:31.873Z",
+  "scrapedAt": "2026-12-01T02:58:28.131Z",
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS3d2RVZh7OT4-wHFWvaTe0CnT3eSH-1rwGxLNyBURh8IZLThRAMXx5pd56XF6AURpWm1cDSsuhsQDj/pubhtml",
   "views": {
     "current-month": [
@@ -4045,10 +4045,13 @@
       {
         "id": "2026-12-03",
         "date": "2026-12-03",
-        "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2NEZCT710117940",
+        "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2294461?resId=62907433",
         "gameMakerUrl": null,
-        "registeredPlayerCount": 1,
+        "registeredPlayerCount": 4,
         "registeredPlayerIds": [
+          "otto-may",
+          "preston-langlois",
+          "sean-liston",
           "tobi-ola"
         ],
         "unmatchedRegistrantNames": []
@@ -4056,7 +4059,7 @@
       {
         "id": "2026-12-10",
         "date": "2026-12-10",
-        "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2YL3DFL101173",
+        "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2330518?resId=62905367",
         "gameMakerUrl": null,
         "registeredPlayerCount": 1,
         "registeredPlayerIds": [
@@ -4067,7 +4070,7 @@
       {
         "id": "2026-12-17",
         "date": "2026-12-17",
-        "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/GM4YT5R1011757",
+        "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2294461?resId=62907435",
         "gameMakerUrl": null,
         "registeredPlayerCount": 1,
         "registeredPlayerIds": [
