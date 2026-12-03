@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-03T15:22:52.383Z",
+  "scrapedAt": "2026-12-03T22:00:37.666Z",
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS3d2RVZh7OT4-wHFWvaTe0CnT3eSH-1rwGxLNyBURh8IZLThRAMXx5pd56XF6AURpWm1cDSsuhsQDj/pubhtml",
   "views": {
     "current-month": [],
@@ -2847,9 +2847,17 @@
       "dupr": 4.553
     },
     {
+      "id": "andrew-lee",
+      "name": "Andrew Lee",
+      "seed": 43,
+      "past60Days": 0,
+      "allTime": 0,
+      "dupr": 4.504
+    },
+    {
       "id": "steven-benedict",
       "name": "Steven Benedict",
-      "seed": 43,
+      "seed": 44,
       "past60Days": 0,
       "allTime": 250,
       "dupr": 4.433
@@ -2857,7 +2865,7 @@
     {
       "id": "josh-wilson",
       "name": "Josh Wilson",
-      "seed": 44,
+      "seed": 45,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 4.386
@@ -2865,7 +2873,7 @@
     {
       "id": "orlando-paez",
       "name": "Orlando Paez",
-      "seed": 45,
+      "seed": 46,
       "past60Days": 0,
       "allTime": 760,
       "dupr": 4.294
@@ -2873,7 +2881,7 @@
     {
       "id": "james-brown",
       "name": "James Brown",
-      "seed": 46,
+      "seed": 47,
       "past60Days": 0,
       "allTime": 500,
       "dupr": 4.292
@@ -2881,7 +2889,7 @@
     {
       "id": "kevin-reque",
       "name": "Kevin Reque",
-      "seed": 47,
+      "seed": 48,
       "past60Days": 0,
       "allTime": 165,
       "dupr": 4.274
@@ -2889,7 +2897,7 @@
     {
       "id": "bekah-ola",
       "name": "Bekah Ola",
-      "seed": 48,
+      "seed": 49,
       "past60Days": 0,
       "allTime": 80,
       "dupr": 4.248
@@ -2897,7 +2905,7 @@
     {
       "id": "matthew-hultman",
       "name": "Matthew Hultman",
-      "seed": 49,
+      "seed": 50,
       "past60Days": 0,
       "allTime": 20,
       "dupr": 4.245
@@ -2905,7 +2913,7 @@
     {
       "id": "sharan-tej-kodumuru",
       "name": "Sharan Tej Kodumuru",
-      "seed": 50,
+      "seed": 51,
       "past60Days": 0,
       "allTime": 5,
       "dupr": 4.136
@@ -2913,7 +2921,7 @@
     {
       "id": "kyle-weaver",
       "name": "Kyle Weaver",
-      "seed": 51,
+      "seed": 52,
       "past60Days": 0,
       "allTime": 3,
       "dupr": 4.121
@@ -2921,7 +2929,7 @@
     {
       "id": "ivan-gutierrez",
       "name": "Ivan Gutierrez",
-      "seed": 52,
+      "seed": 53,
       "past60Days": 0,
       "allTime": 1500,
       "dupr": 4.111
@@ -2929,7 +2937,7 @@
     {
       "id": "randy-walters",
       "name": "Randy Walters",
-      "seed": 53,
+      "seed": 54,
       "past60Days": 0,
       "allTime": 10,
       "dupr": 4.091
@@ -2937,7 +2945,7 @@
     {
       "id": "matthew-trokey",
       "name": "Matthew Trokey",
-      "seed": 54,
+      "seed": 55,
       "past60Days": 0,
       "allTime": 10,
       "dupr": 4.062
@@ -2945,7 +2953,7 @@
     {
       "id": "nick-borger",
       "name": "Nick Borger",
-      "seed": 55,
+      "seed": 56,
       "past60Days": 0,
       "allTime": 10,
       "dupr": 4.059
@@ -2953,7 +2961,7 @@
     {
       "id": "todd-wahl",
       "name": "Todd Wahl",
-      "seed": 56,
+      "seed": 57,
       "past60Days": 0,
       "allTime": 60,
       "dupr": 4.009
@@ -2961,7 +2969,7 @@
     {
       "id": "phil-mckenna",
       "name": "Phil Mckenna",
-      "seed": 57,
+      "seed": 58,
       "past60Days": 0,
       "allTime": 6,
       "dupr": 3.979
@@ -2969,7 +2977,7 @@
     {
       "id": "sai-ram-reddy-tipireddy",
       "name": "Sai Ram Reddy Tipireddy",
-      "seed": 58,
+      "seed": 59,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 3.88
@@ -2977,7 +2985,7 @@
     {
       "id": "sreekanth-peyyeti",
       "name": "Sreekanth Peyyeti",
-      "seed": 59,
+      "seed": 60,
       "past60Days": 0,
       "allTime": 100,
       "dupr": 3.876
@@ -2985,7 +2993,7 @@
     {
       "id": "matthew-johnson",
       "name": "Matthew Johnson",
-      "seed": 60,
+      "seed": 61,
       "past60Days": 0,
       "allTime": 175,
       "dupr": 3.764
@@ -2993,7 +3001,7 @@
     {
       "id": "sam-ngo",
       "name": "Sam Ngo",
-      "seed": 61,
+      "seed": 62,
       "past60Days": 0,
       "allTime": 480,
       "dupr": 3.596
@@ -3001,7 +3009,7 @@
     {
       "id": "mayur-ostwal",
       "name": "Mayur Ostwal",
-      "seed": 62,
+      "seed": 63,
       "past60Days": 0,
       "allTime": 500,
       "dupr": 2
@@ -3009,7 +3017,7 @@
     {
       "id": "khoa-nguyen",
       "name": "Khoa Nguyen",
-      "seed": 63,
+      "seed": 64,
       "past60Days": 0,
       "allTime": 350,
       "dupr": 2
@@ -3017,7 +3025,7 @@
     {
       "id": "libby-liston",
       "name": "Libby Liston",
-      "seed": 64,
+      "seed": 65,
       "past60Days": 0,
       "allTime": 250,
       "dupr": 2
@@ -3025,7 +3033,7 @@
     {
       "id": "sai-ram-reddy",
       "name": "Sai Ram Reddy",
-      "seed": 65,
+      "seed": 66,
       "past60Days": 0,
       "allTime": 2,
       "dupr": 2
@@ -3038,11 +3046,13 @@
         "date": "2026-12-03",
         "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2294461?resId=62907433",
         "gameMakerUrl": null,
-        "registeredPlayerCount": 7,
+        "registeredPlayerCount": 9,
         "registeredPlayerIds": [
+          "andrew-lee",
           "dev-newsome",
           "john-paden",
           "matt-fleming",
+          "michael-randle",
           "otto-may",
           "preston-langlois",
           "sean-liston",

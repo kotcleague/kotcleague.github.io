@@ -4,6 +4,7 @@ import EmptyState from "@/components/EmptyState";
 import LeaderboardPageShell from "@/components/LeaderboardPageShell";
 import PageContent from "@/components/PageContent";
 import PageHeader from "@/components/PageHeader";
+import RegistrationLink from "@/components/RegistrationLink";
 import SectionHeading from "@/components/SectionHeading";
 import StatGrid from "@/components/StatGrid";
 import { ROUTES } from "@/config/site";
@@ -53,15 +54,24 @@ function LoadedUpcomingEventAssignments({
         eyebrow="Initial court assignments"
         description="Seeding is first determined by past 60 day rankings then by DUPR."
         footer={
-          <StatGrid
-            className="border-b-0 pb-0"
-            columns={2}
-            compact
-            items={[
-              { label: "Players", value: players.length },
-              { label: "Courts", value: assignmentPlan.courts.length },
-            ]}
-          />
+          <div className="flex flex-col gap-5 border-t border-slate-200 pt-4 sm:flex-row sm:items-center sm:justify-between dark:border-slate-800">
+            <StatGrid
+              className="w-full max-w-xs border-0 py-0"
+              columns={2}
+              compact
+              items={[
+                { label: "Players", value: players.length },
+                { label: "Courts", value: assignmentPlan.courts.length },
+              ]}
+            />
+            {event.courtReserveUrl && (
+              <div className="grid sm:block sm:shrink-0">
+                <RegistrationLink href={event.courtReserveUrl}>
+                  Register on CourtReserve
+                </RegistrationLink>
+              </div>
+            )}
+          </div>
         }
       >
         {formatLeagueDate(event.date)}
