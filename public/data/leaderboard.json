@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-03T13:24:42.668Z",
+  "scrapedAt": "2026-12-03T15:22:52.383Z",
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS3d2RVZh7OT4-wHFWvaTe0CnT3eSH-1rwGxLNyBURh8IZLThRAMXx5pd56XF6AURpWm1cDSsuhsQDj/pubhtml",
   "views": {
     "current-month": [],
@@ -2511,9 +2511,297 @@
   },
   "seeding": [
     {
+      "id": "tobi-ola",
+      "name": "Tobi Ola",
+      "seed": 1,
+      "past60Days": 6600,
+      "allTime": 11175,
+      "dupr": 4.525
+    },
+    {
+      "id": "brian-romine",
+      "name": "Brian Romine",
+      "seed": 2,
+      "past60Days": 5040,
+      "allTime": 6335,
+      "dupr": 4.388
+    },
+    {
+      "id": "garrett-hallemeier",
+      "name": "Garrett Hallemeier",
+      "seed": 3,
+      "past60Days": 2625,
+      "allTime": 6375,
+      "dupr": 4.597
+    },
+    {
+      "id": "john-paden",
+      "name": "John Paden",
+      "seed": 4,
+      "past60Days": 2450,
+      "allTime": 4207,
+      "dupr": 4.577
+    },
+    {
+      "id": "matt-fleming",
+      "name": "Matt Fleming",
+      "seed": 5,
+      "past60Days": 1600,
+      "allTime": 1695,
+      "dupr": 4.303
+    },
+    {
+      "id": "mat-sevilla",
+      "name": "Mat Sevilla",
+      "seed": 6,
+      "past60Days": 1580,
+      "allTime": 1835,
+      "dupr": 4.476
+    },
+    {
+      "id": "aniket-sharma",
+      "name": "Aniket Sharma",
+      "seed": 7,
+      "past60Days": 1500,
+      "allTime": 2300,
+      "dupr": 4.633
+    },
+    {
+      "id": "otto-may",
+      "name": "Otto May",
+      "seed": 8,
+      "past60Days": 1200,
+      "allTime": 1200,
+      "dupr": 4.217
+    },
+    {
+      "id": "jarrett-menary",
+      "name": "Jarrett Menary",
+      "seed": 9,
+      "past60Days": 1070,
+      "allTime": 1082,
+      "dupr": 4.112
+    },
+    {
+      "id": "michael-fan",
+      "name": "Michael Fan",
+      "seed": 10,
+      "past60Days": 810,
+      "allTime": 2635,
+      "dupr": 4.28
+    },
+    {
+      "id": "derek-dallas",
+      "name": "Derek Dallas",
+      "seed": 11,
+      "past60Days": 780,
+      "allTime": 860,
+      "dupr": 4.142
+    },
+    {
+      "id": "brett-mell",
+      "name": "Brett Mell",
+      "seed": 12,
+      "past60Days": 750,
+      "allTime": 2150,
+      "dupr": 4.841
+    },
+    {
+      "id": "jeff-ross",
+      "name": "Jeff Ross",
+      "seed": 13,
+      "past60Days": 750,
+      "allTime": 750,
+      "dupr": 4.226
+    },
+    {
+      "id": "preston-langlois",
+      "name": "Preston Langlois",
+      "seed": 14,
+      "past60Days": 700,
+      "allTime": 1050,
+      "dupr": 4.076
+    },
+    {
+      "id": "sean-liston",
+      "name": "Sean Liston",
+      "seed": 15,
+      "past60Days": 605,
+      "allTime": 3045,
+      "dupr": 4.019
+    },
+    {
+      "id": "michael-randle",
+      "name": "Michael Randle",
+      "seed": 16,
+      "past60Days": 585,
+      "allTime": 645,
+      "dupr": 4.314
+    },
+    {
+      "id": "jon-richert",
+      "name": "Jon Richert",
+      "seed": 17,
+      "past60Days": 580,
+      "allTime": 1740,
+      "dupr": 4.509
+    },
+    {
+      "id": "mike-scibona",
+      "name": "Mike Scibona",
+      "seed": 18,
+      "past60Days": 560,
+      "allTime": 580,
+      "dupr": 4.392
+    },
+    {
+      "id": "john-tuason",
+      "name": "John Tuason",
+      "seed": 19,
+      "past60Days": 475,
+      "allTime": 825,
+      "dupr": 4.122
+    },
+    {
+      "id": "ramy-shoela",
+      "name": "Ramy Shoela",
+      "seed": 20,
+      "past60Days": 425,
+      "allTime": 425,
+      "dupr": 4.113
+    },
+    {
+      "id": "christopher-lee",
+      "name": "Christopher Lee",
+      "seed": 21,
+      "past60Days": 375,
+      "allTime": 375,
+      "dupr": 4.459
+    },
+    {
+      "id": "luke-bovee",
+      "name": "Luke Bovee",
+      "seed": 22,
+      "past60Days": 350,
+      "allTime": 370,
+      "dupr": 4.011
+    },
+    {
+      "id": "matt-landolt",
+      "name": "Matt Landolt",
+      "seed": 23,
+      "past60Days": 250,
+      "allTime": 250,
+      "dupr": 4.423
+    },
+    {
+      "id": "chase-blickhan",
+      "name": "Chase Blickhan",
+      "seed": 24,
+      "past60Days": 175,
+      "allTime": 3725,
+      "dupr": 4.931
+    },
+    {
+      "id": "dan-green",
+      "name": "Dan Green",
+      "seed": 25,
+      "past60Days": 175,
+      "allTime": 175,
+      "dupr": 4.398
+    },
+    {
+      "id": "chris-goff",
+      "name": "Chris Goff",
+      "seed": 26,
+      "past60Days": 125,
+      "allTime": 125,
+      "dupr": 4.445
+    },
+    {
+      "id": "jon-harris",
+      "name": "Jon Harris",
+      "seed": 27,
+      "past60Days": 125,
+      "allTime": 2925,
+      "dupr": 4.391
+    },
+    {
+      "id": "kevin-folkl",
+      "name": "Kevin Folkl",
+      "seed": 28,
+      "past60Days": 100,
+      "allTime": 100,
+      "dupr": 4.05
+    },
+    {
+      "id": "rick-phung",
+      "name": "Rick Phung",
+      "seed": 29,
+      "past60Days": 90,
+      "allTime": 90,
+      "dupr": 2
+    },
+    {
+      "id": "daton-rippley",
+      "name": "Daton Rippley",
+      "seed": 30,
+      "past60Days": 80,
+      "allTime": 80,
+      "dupr": 4.289
+    },
+    {
+      "id": "ryan-niedermayer",
+      "name": "Ryan Niedermayer",
+      "seed": 31,
+      "past60Days": 80,
+      "allTime": 95,
+      "dupr": 4.202
+    },
+    {
+      "id": "austin-lin",
+      "name": "Austin Lin",
+      "seed": 32,
+      "past60Days": 60,
+      "allTime": 160,
+      "dupr": 4.33
+    },
+    {
+      "id": "shiva-garimella",
+      "name": "Shiva Garimella",
+      "seed": 33,
+      "past60Days": 60,
+      "allTime": 155,
+      "dupr": 4.106
+    },
+    {
+      "id": "tim-long",
+      "name": "Tim Long",
+      "seed": 34,
+      "past60Days": 40,
+      "allTime": 40,
+      "dupr": 2
+    },
+    {
+      "id": "matt-goodwin",
+      "name": "Matt Goodwin",
+      "seed": 35,
+      "past60Days": 30,
+      "allTime": 30,
+      "dupr": 4.242
+    },
+    {
+      "id": "farhad-saifuddin",
+      "name": "Farhad Saifuddin",
+      "seed": 36,
+      "past60Days": 15,
+      "allTime": 15,
+      "dupr": 4.304
+    },
+    {
       "id": "jason-rule",
       "name": "Jason Rule",
-      "seed": 1,
+      "seed": 37,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 5.12
@@ -2521,439 +2809,167 @@
     {
       "id": "kyle-laramie",
       "name": "Kyle Laramie",
-      "seed": 2,
+      "seed": 38,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 750,
       "dupr": 5.033
-    },
-    {
-      "id": "chase-blickhan",
-      "name": "Chase Blickhan",
-      "seed": 3,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.931
-    },
-    {
-      "id": "brett-mell",
-      "name": "Brett Mell",
-      "seed": 4,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.841
     },
     {
       "id": "preston-behlmann",
       "name": "Preston Behlmann",
-      "seed": 5,
+      "seed": 39,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 2275,
       "dupr": 4.698
     },
     {
       "id": "dev-newsome",
       "name": "Dev Newsome",
-      "seed": 6,
+      "seed": 40,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 830,
       "dupr": 4.663
     },
     {
       "id": "brooks-toth",
       "name": "Brooks Toth",
-      "seed": 7,
+      "seed": 41,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 30,
       "dupr": 4.644
-    },
-    {
-      "id": "aniket-sharma",
-      "name": "Aniket Sharma",
-      "seed": 8,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.633
-    },
-    {
-      "id": "garrett-hallemeier",
-      "name": "Garrett Hallemeier",
-      "seed": 9,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.597
-    },
-    {
-      "id": "john-paden",
-      "name": "John Paden",
-      "seed": 10,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.577
     },
     {
       "id": "dominic-williams",
       "name": "Dominic Williams",
-      "seed": 11,
+      "seed": 42,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 300,
       "dupr": 4.553
-    },
-    {
-      "id": "tobi-ola",
-      "name": "Tobi Ola",
-      "seed": 12,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.525
-    },
-    {
-      "id": "jon-richert",
-      "name": "Jon Richert",
-      "seed": 13,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.509
-    },
-    {
-      "id": "mat-sevilla",
-      "name": "Mat Sevilla",
-      "seed": 14,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.476
-    },
-    {
-      "id": "christopher-lee",
-      "name": "Christopher Lee",
-      "seed": 15,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.459
-    },
-    {
-      "id": "chris-goff",
-      "name": "Chris Goff",
-      "seed": 16,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.445
     },
     {
       "id": "steven-benedict",
       "name": "Steven Benedict",
-      "seed": 17,
+      "seed": 43,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 250,
       "dupr": 4.433
-    },
-    {
-      "id": "matt-landolt",
-      "name": "Matt Landolt",
-      "seed": 18,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.423
-    },
-    {
-      "id": "dan-green",
-      "name": "Dan Green",
-      "seed": 19,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.398
-    },
-    {
-      "id": "mike-scibona",
-      "name": "Mike Scibona",
-      "seed": 20,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.392
-    },
-    {
-      "id": "jon-harris",
-      "name": "Jon Harris",
-      "seed": 21,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.391
-    },
-    {
-      "id": "brian-romine",
-      "name": "Brian Romine",
-      "seed": 22,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.388
     },
     {
       "id": "josh-wilson",
       "name": "Josh Wilson",
-      "seed": 23,
+      "seed": 44,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 4.386
     },
     {
-      "id": "austin-lin",
-      "name": "Austin Lin",
-      "seed": 24,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.33
-    },
-    {
-      "id": "michael-randle",
-      "name": "Michael Randle",
-      "seed": 25,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.314
-    },
-    {
-      "id": "farhad-saifuddin",
-      "name": "Farhad Saifuddin",
-      "seed": 26,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.304
-    },
-    {
-      "id": "matt-fleming",
-      "name": "Matt Fleming",
-      "seed": 27,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.303
-    },
-    {
       "id": "orlando-paez",
       "name": "Orlando Paez",
-      "seed": 28,
+      "seed": 45,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 760,
       "dupr": 4.294
     },
     {
       "id": "james-brown",
       "name": "James Brown",
-      "seed": 29,
+      "seed": 46,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 500,
       "dupr": 4.292
-    },
-    {
-      "id": "daton-rippley",
-      "name": "Daton Rippley",
-      "seed": 30,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.289
-    },
-    {
-      "id": "michael-fan",
-      "name": "Michael Fan",
-      "seed": 31,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.28
     },
     {
       "id": "kevin-reque",
       "name": "Kevin Reque",
-      "seed": 32,
+      "seed": 47,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 165,
       "dupr": 4.274
     },
     {
       "id": "bekah-ola",
       "name": "Bekah Ola",
-      "seed": 33,
+      "seed": 48,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 80,
       "dupr": 4.248
     },
     {
       "id": "matthew-hultman",
       "name": "Matthew Hultman",
-      "seed": 34,
+      "seed": 49,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 20,
       "dupr": 4.245
-    },
-    {
-      "id": "matt-goodwin",
-      "name": "Matt Goodwin",
-      "seed": 35,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.242
-    },
-    {
-      "id": "jeff-ross",
-      "name": "Jeff Ross",
-      "seed": 36,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.226
-    },
-    {
-      "id": "otto-may",
-      "name": "Otto May",
-      "seed": 37,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.217
-    },
-    {
-      "id": "ryan-niedermayer",
-      "name": "Ryan Niedermayer",
-      "seed": 38,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.202
-    },
-    {
-      "id": "derek-dallas",
-      "name": "Derek Dallas",
-      "seed": 39,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.142
     },
     {
       "id": "sharan-tej-kodumuru",
       "name": "Sharan Tej Kodumuru",
-      "seed": 40,
+      "seed": 50,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 5,
       "dupr": 4.136
-    },
-    {
-      "id": "john-tuason",
-      "name": "John Tuason",
-      "seed": 41,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.122
     },
     {
       "id": "kyle-weaver",
       "name": "Kyle Weaver",
-      "seed": 42,
+      "seed": 51,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 3,
       "dupr": 4.121
-    },
-    {
-      "id": "ramy-shoela",
-      "name": "Ramy Shoela",
-      "seed": 43,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.113
-    },
-    {
-      "id": "jarrett-menary",
-      "name": "Jarrett Menary",
-      "seed": 44,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.112
     },
     {
       "id": "ivan-gutierrez",
       "name": "Ivan Gutierrez",
-      "seed": 45,
+      "seed": 52,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 1500,
       "dupr": 4.111
-    },
-    {
-      "id": "shiva-garimella",
-      "name": "Shiva Garimella",
-      "seed": 46,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.106
     },
     {
       "id": "randy-walters",
       "name": "Randy Walters",
-      "seed": 47,
+      "seed": 53,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 10,
       "dupr": 4.091
-    },
-    {
-      "id": "preston-langlois",
-      "name": "Preston Langlois",
-      "seed": 48,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.076
     },
     {
       "id": "matthew-trokey",
       "name": "Matthew Trokey",
-      "seed": 49,
+      "seed": 54,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 10,
       "dupr": 4.062
     },
     {
       "id": "nick-borger",
       "name": "Nick Borger",
-      "seed": 50,
+      "seed": 55,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 10,
       "dupr": 4.059
-    },
-    {
-      "id": "kevin-folkl",
-      "name": "Kevin Folkl",
-      "seed": 51,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.05
-    },
-    {
-      "id": "sean-liston",
-      "name": "Sean Liston",
-      "seed": 52,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.019
-    },
-    {
-      "id": "luke-bovee",
-      "name": "Luke Bovee",
-      "seed": 53,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 4.011
     },
     {
       "id": "todd-wahl",
       "name": "Todd Wahl",
-      "seed": 54,
+      "seed": 56,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 60,
       "dupr": 4.009
     },
     {
       "id": "phil-mckenna",
       "name": "Phil Mckenna",
-      "seed": 55,
+      "seed": 57,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 6,
       "dupr": 3.979
     },
     {
       "id": "sai-ram-reddy-tipireddy",
       "name": "Sai Ram Reddy Tipireddy",
-      "seed": 56,
+      "seed": 58,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 3.88
@@ -2961,73 +2977,57 @@
     {
       "id": "sreekanth-peyyeti",
       "name": "Sreekanth Peyyeti",
-      "seed": 57,
+      "seed": 59,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 100,
       "dupr": 3.876
     },
     {
       "id": "matthew-johnson",
       "name": "Matthew Johnson",
-      "seed": 58,
+      "seed": 60,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 175,
       "dupr": 3.764
     },
     {
       "id": "sam-ngo",
       "name": "Sam Ngo",
-      "seed": 59,
+      "seed": 61,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 480,
       "dupr": 3.596
     },
     {
       "id": "mayur-ostwal",
       "name": "Mayur Ostwal",
-      "seed": 60,
+      "seed": 62,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 500,
       "dupr": 2
     },
     {
       "id": "khoa-nguyen",
       "name": "Khoa Nguyen",
-      "seed": 61,
+      "seed": 63,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 350,
       "dupr": 2
     },
     {
       "id": "libby-liston",
       "name": "Libby Liston",
-      "seed": 62,
+      "seed": 64,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 250,
       "dupr": 2
     },
     {
       "id": "sai-ram-reddy",
       "name": "Sai Ram Reddy",
-      "seed": 63,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 2
-    },
-    {
-      "id": "tim-long",
-      "name": "Tim Long",
-      "seed": 64,
-      "past60Days": 0,
-      "allTime": 0,
-      "dupr": 2
-    },
-    {
-      "id": "rick-phung",
-      "name": "Rick Phung",
       "seed": 65,
       "past60Days": 0,
-      "allTime": 0,
+      "allTime": 2,
       "dupr": 2
     }
   ],
