@@ -36,11 +36,11 @@ const EVENT_POINTS = [
 
 const LEADERBOARD_POINTS = [
   { standing: "1st", two: 1000, five: 2500 },
-  { standing: "2nd", two: 800, five: 2000 },
-  { standing: "3rd", two: 600, five: 1500 },
-  { standing: "5th", two: 400, five: 1000 },
-  { standing: "8th", two: 200, five: 500 },
-  { standing: "11th", two: 100, five: 250 },
+  { standing: "2nd", two: 700, five: 1750 },
+  { standing: "3rd", two: 500, five: 1250 },
+  { standing: "5th", two: 250, five: 625 },
+  { standing: "8th", two: 80, five: 200 },
+  { standing: "11th", two: 30, five: 75 },
 ];
 
 const LEAGUE_FACTS = [
@@ -62,7 +62,7 @@ const LEAGUE_FACTS = [
   {
     icon: CircleDollarSign,
     label: "Cost",
-    lines: ["Members $12", "Guests $32"],
+    lines: ["Members $12", "Guests $22"],
     note: "Plus tax",
   },
 ];
@@ -105,7 +105,7 @@ export default function LeagueDetails({ leaderboardUrl }: LeagueDetailsProps) {
             footer={
               <p className="text-sm leading-5 text-slate-600 dark:text-slate-300">
                 <strong className="text-ink dark:text-white">Scoring:</strong>{" "}
-                rally scoring to 21, win by 1, no freeze. Enter scores in Game
+                rally scoring to 21, win by 2, no freeze. Enter scores in Game
                 Maker. KOTC events are not DUPR-rated.
               </p>
             }
@@ -178,7 +178,7 @@ export default function LeagueDetails({ leaderboardUrl }: LeagueDetailsProps) {
           <SectionHeading
             eyebrow="Game Maker points"
             id="points-reference"
-            description="Use this as a reference, not a rulebook. Court 1 is worth the most; each lower court is worth about 71% of the court above it. Game Maker orders event standings by GM points, then win percentage, head-to-head, point differential, and head-to-head point differential."
+            description="Court 1 is worth the most; each lower court is worth about 71% of the court above it. Game Maker orders event standings by GM points, then win percentage, head-to-head, point differential, and head-to-head point differential."
           >
             Points by court
           </SectionHeading>
@@ -218,7 +218,7 @@ export default function LeagueDetails({ leaderboardUrl }: LeagueDetailsProps) {
           <SectionHeading
             eyebrow="Leaderboard points"
             id="leaderboard-points"
-            description="Awards scale with the number of courts. First place earns the maximum; second earns 80%; third earns 60%; awards then decrease through the rest of the field."
+            description="Awards scale with the number of courts. First place earns the maximum; second earns 70%; third earns 50%; awards then decrease through the rest of the field."
           >
             Points by finish
           </SectionHeading>
