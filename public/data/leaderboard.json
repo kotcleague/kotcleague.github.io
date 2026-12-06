@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T03:52:35.215Z",
+  "scrapedAt": "2026-12-06T13:42:54.272Z",
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS3d2RVZh7OT4-wHFWvaTe0CnT3eSH-1rwGxLNyBURh8IZLThRAMXx5pd56XF6AURpWm1cDSsuhsQDj/pubhtml",
   "views": {
     "current-month": [
@@ -3320,8 +3320,9 @@
         "date": "2026-12-10",
         "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2YL3DFL101173",
         "gameMakerUrl": null,
-        "registeredPlayerCount": 5,
+        "registeredPlayerCount": 6,
         "registeredPlayerIds": [
+          "aniket-sharma",
           "daton-rippley",
           "kevin-folkl",
           "preston-langlois",
