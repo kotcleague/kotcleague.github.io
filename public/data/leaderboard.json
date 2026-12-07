@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-07T08:08:42.778Z",
+  "scrapedAt": "2026-12-07T21:53:17.092Z",
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS3d2RVZh7OT4-wHFWvaTe0CnT3eSH-1rwGxLNyBURh8IZLThRAMXx5pd56XF6AURpWm1cDSsuhsQDj/pubhtml",
   "views": {
     "current-month": [
@@ -3177,9 +3177,17 @@
       "dupr": 4.248
     },
     {
+      "id": "brad-donley",
+      "name": "Brad Donley",
+      "seed": 50,
+      "past60Days": 0,
+      "allTime": 0,
+      "dupr": 4.246
+    },
+    {
       "id": "matthew-hultman",
       "name": "Matthew Hultman",
-      "seed": 50,
+      "seed": 51,
       "past60Days": 0,
       "allTime": 20,
       "dupr": 4.245
@@ -3187,7 +3195,7 @@
     {
       "id": "sharan-tej-kodumuru",
       "name": "Sharan Tej Kodumuru",
-      "seed": 51,
+      "seed": 52,
       "past60Days": 0,
       "allTime": 5,
       "dupr": 4.136
@@ -3195,7 +3203,7 @@
     {
       "id": "kyle-weaver",
       "name": "Kyle Weaver",
-      "seed": 52,
+      "seed": 53,
       "past60Days": 0,
       "allTime": 3,
       "dupr": 4.121
@@ -3203,7 +3211,7 @@
     {
       "id": "ivan-gutierrez",
       "name": "Ivan Gutierrez",
-      "seed": 53,
+      "seed": 54,
       "past60Days": 0,
       "allTime": 1500,
       "dupr": 4.111
@@ -3211,7 +3219,7 @@
     {
       "id": "randy-walters",
       "name": "Randy Walters",
-      "seed": 54,
+      "seed": 55,
       "past60Days": 0,
       "allTime": 10,
       "dupr": 4.091
@@ -3219,7 +3227,7 @@
     {
       "id": "matthew-trokey",
       "name": "Matthew Trokey",
-      "seed": 55,
+      "seed": 56,
       "past60Days": 0,
       "allTime": 10,
       "dupr": 4.062
@@ -3227,7 +3235,7 @@
     {
       "id": "nick-borger",
       "name": "Nick Borger",
-      "seed": 56,
+      "seed": 57,
       "past60Days": 0,
       "allTime": 10,
       "dupr": 4.059
@@ -3235,7 +3243,7 @@
     {
       "id": "todd-wahl",
       "name": "Todd Wahl",
-      "seed": 57,
+      "seed": 58,
       "past60Days": 0,
       "allTime": 60,
       "dupr": 4.009
@@ -3243,7 +3251,7 @@
     {
       "id": "phil-mckenna",
       "name": "Phil Mckenna",
-      "seed": 58,
+      "seed": 59,
       "past60Days": 0,
       "allTime": 6,
       "dupr": 3.979
@@ -3251,7 +3259,7 @@
     {
       "id": "sai-ram-reddy-tipireddy",
       "name": "Sai Ram Reddy Tipireddy",
-      "seed": 59,
+      "seed": 60,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 3.88
@@ -3259,7 +3267,7 @@
     {
       "id": "sreekanth-peyyeti",
       "name": "Sreekanth Peyyeti",
-      "seed": 60,
+      "seed": 61,
       "past60Days": 0,
       "allTime": 100,
       "dupr": 3.876
@@ -3267,7 +3275,7 @@
     {
       "id": "matthew-johnson",
       "name": "Matthew Johnson",
-      "seed": 61,
+      "seed": 62,
       "past60Days": 0,
       "allTime": 175,
       "dupr": 3.764
@@ -3275,7 +3283,7 @@
     {
       "id": "sam-ngo",
       "name": "Sam Ngo",
-      "seed": 62,
+      "seed": 63,
       "past60Days": 0,
       "allTime": 480,
       "dupr": 3.596
@@ -3283,7 +3291,7 @@
     {
       "id": "mayur-ostwal",
       "name": "Mayur Ostwal",
-      "seed": 63,
+      "seed": 64,
       "past60Days": 0,
       "allTime": 500,
       "dupr": 2
@@ -3291,7 +3299,7 @@
     {
       "id": "khoa-nguyen",
       "name": "Khoa Nguyen",
-      "seed": 64,
+      "seed": 65,
       "past60Days": 0,
       "allTime": 350,
       "dupr": 2
@@ -3299,7 +3307,7 @@
     {
       "id": "libby-liston",
       "name": "Libby Liston",
-      "seed": 65,
+      "seed": 66,
       "past60Days": 0,
       "allTime": 250,
       "dupr": 2
@@ -3307,7 +3315,7 @@
     {
       "id": "sai-ram-reddy",
       "name": "Sai Ram Reddy",
-      "seed": 66,
+      "seed": 67,
       "past60Days": 0,
       "allTime": 2,
       "dupr": 2
@@ -3320,9 +3328,10 @@
         "date": "2026-12-10",
         "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2YL3DFL101173",
         "gameMakerUrl": null,
-        "registeredPlayerCount": 7,
+        "registeredPlayerCount": 8,
         "registeredPlayerIds": [
           "aniket-sharma",
+          "brad-donley",
           "daton-rippley",
           "kevin-folkl",
           "michael-randle",
