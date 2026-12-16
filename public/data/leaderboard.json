@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T05:05:18.681Z",
+  "scrapedAt": "2026-12-16T01:11:27.835Z",
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS3d2RVZh7OT4-wHFWvaTe0CnT3eSH-1rwGxLNyBURh8IZLThRAMXx5pd56XF6AURpWm1cDSsuhsQDj/pubhtml",
   "views": {
     "current-month": [
@@ -345,17 +345,17 @@
         "id": "tobi-ola",
         "rank": 1,
         "name": "Tobi Ola",
-        "points": 7725,
+        "points": 6975,
         "gold": 5,
         "silver": 0,
-        "bronze": 1,
-        "gameMakerPoints": 42129,
-        "wins": 43,
-        "losses": 15,
-        "winRate": 74,
-        "pointsEarned": 1146,
-        "pointsAgainst": 1000,
-        "pointDifferential": 6.8,
+        "bronze": 0,
+        "gameMakerPoints": 37646,
+        "wins": 38,
+        "losses": 12,
+        "winRate": 76,
+        "pointsEarned": 993,
+        "pointsAgainst": 863,
+        "pointDifferential": 7,
         "move": {
           "dir": "none",
           "places": 0
@@ -363,29 +363,8 @@
         "photoUrl": "https://pbgm-app.b-cdn.net/profile-images/a37ce612-3baa-48a8-9b54-17b43bb72141/89116d89-478d-493e-b53e-9a36d22367ca.jpg"
       },
       {
-        "id": "brian-romine",
-        "rank": 2,
-        "name": "Brian Romine",
-        "points": 3540,
-        "gold": 0,
-        "silver": 3,
-        "bronze": 0,
-        "gameMakerPoints": 17526,
-        "wins": 18,
-        "losses": 11,
-        "winRate": 62,
-        "pointsEarned": 553,
-        "pointsAgainst": 521,
-        "pointDifferential": 3,
-        "move": {
-          "dir": "none",
-          "places": 0
-        },
-        "photoUrl": null
-      },
-      {
         "id": "garrett-hallemeier",
-        "rank": 3,
+        "rank": 2,
         "name": "Garrett Hallemeier",
         "points": 2500,
         "gold": 1,
@@ -405,20 +384,41 @@
         "photoUrl": null
       },
       {
+        "id": "brian-romine",
+        "rank": 3,
+        "name": "Brian Romine",
+        "points": 2490,
+        "gold": 0,
+        "silver": 2,
+        "bronze": 0,
+        "gameMakerPoints": 12496,
+        "wins": 13,
+        "losses": 8,
+        "winRate": 62,
+        "pointsEarned": 411,
+        "pointsAgainst": 384,
+        "pointDifferential": 3.4,
+        "move": {
+          "dir": "none",
+          "places": 0
+        },
+        "photoUrl": null
+      },
+      {
         "id": "mat-sevilla",
         "rank": 4,
         "name": "Mat Sevilla",
-        "points": 2430,
+        "points": 2180,
         "gold": 0,
         "silver": 0,
         "bronze": 2,
-        "gameMakerPoints": 25009,
-        "wins": 26,
-        "losses": 25,
+        "gameMakerPoints": 21383,
+        "wins": 22,
+        "losses": 21,
         "winRate": 51,
-        "pointsEarned": 961,
-        "pointsAgainst": 972,
-        "pointDifferential": -0.6,
+        "pointsEarned": 811,
+        "pointsAgainst": 813,
+        "pointDifferential": -0.1,
         "move": {
           "dir": "up",
           "places": 1
@@ -426,29 +426,8 @@
         "photoUrl": "https://pbgm-app.b-cdn.net/profile-images/14a659bd-dd4a-43ee-849f-c3317c2b4a42/6fd6e0a3-01fa-4f25-b47a-98a4301a6440.jpg"
       },
       {
-        "id": "otto-may",
-        "rank": 5,
-        "name": "Otto May",
-        "points": 2300,
-        "gold": 0,
-        "silver": 0,
-        "bronze": 1,
-        "gameMakerPoints": 20441,
-        "wins": 23,
-        "losses": 21,
-        "winRate": 52,
-        "pointsEarned": 822,
-        "pointsAgainst": 817,
-        "pointDifferential": 0.3,
-        "move": {
-          "dir": "up",
-          "places": 2
-        },
-        "photoUrl": null
-      },
-      {
         "id": "john-paden",
-        "rank": 6,
+        "rank": 5,
         "name": "John Paden",
         "points": 2100,
         "gold": 0,
@@ -463,34 +442,34 @@
         "pointDifferential": 4.8,
         "move": {
           "dir": "down",
-          "places": 2
+          "places": 1
         },
         "photoUrl": null
       },
       {
-        "id": "aniket-sharma",
-        "rank": 7,
-        "name": "Aniket Sharma",
-        "points": 2000,
-        "gold": 1,
+        "id": "otto-may",
+        "rank": 6,
+        "name": "Otto May",
+        "points": 1950,
+        "gold": 0,
         "silver": 0,
-        "bronze": 0,
-        "gameMakerPoints": 10851,
-        "wins": 12,
-        "losses": 4,
-        "winRate": 75,
-        "pointsEarned": 312,
-        "pointsAgainst": 245,
-        "pointDifferential": 12,
+        "bronze": 1,
+        "gameMakerPoints": 16546,
+        "wins": 18,
+        "losses": 18,
+        "winRate": 50,
+        "pointsEarned": 664,
+        "pointsAgainst": 675,
+        "pointDifferential": -0.8,
         "move": {
-          "dir": "up",
-          "places": 1
+          "dir": "none",
+          "places": 0
         },
-        "photoUrl": "https://pbgm-app.b-cdn.net/profile-images/4aa801cd-26a8-4acb-a259-5ea9f0f69f84/2069f8d2-a36d-41c4-b1c9-4f300a0675db.jpg"
+        "photoUrl": null
       },
       {
         "id": "michael-randle",
-        "rank": 8,
+        "rank": 7,
         "name": "Michael Randle",
         "points": 1715,
         "gold": 0,
@@ -510,29 +489,8 @@
         "photoUrl": null
       },
       {
-        "id": "matt-fleming",
-        "rank": 9,
-        "name": "Matt Fleming",
-        "points": 1700,
-        "gold": 0,
-        "silver": 0,
-        "bronze": 1,
-        "gameMakerPoints": 17533,
-        "wins": 17,
-        "losses": 23,
-        "winRate": 43,
-        "pointsEarned": 733,
-        "pointsAgainst": 780,
-        "pointDifferential": -3.1,
-        "move": {
-          "dir": "down",
-          "places": 3
-        },
-        "photoUrl": "https://cdn.pickleball.com/profile-images/1766099689318/IMG_6190.jpeg?width=190&height=190&optimizer=image&saturation=0&face_crop=true"
-      },
-      {
         "id": "tyler-mckenna",
-        "rank": 10,
+        "rank": 8,
         "name": "Tyler McKenna",
         "points": 1500,
         "gold": 1,
@@ -552,20 +510,41 @@
         "photoUrl": null
       },
       {
+        "id": "matt-fleming",
+        "rank": 9,
+        "name": "Matt Fleming",
+        "points": 1200,
+        "gold": 0,
+        "silver": 0,
+        "bronze": 1,
+        "gameMakerPoints": 13271,
+        "wins": 13,
+        "losses": 19,
+        "winRate": 41,
+        "pointsEarned": 593,
+        "pointsAgainst": 630,
+        "pointDifferential": -3,
+        "move": {
+          "dir": "down",
+          "places": 2
+        },
+        "photoUrl": "https://cdn.pickleball.com/profile-images/1766099689318/IMG_6190.jpeg?width=190&height=190&optimizer=image&saturation=0&face_crop=true"
+      },
+      {
         "id": "jarrett-menary",
-        "rank": 11,
+        "rank": 10,
         "name": "Jarrett Menary",
-        "points": 1070,
+        "points": 1040,
         "gold": 0,
         "silver": 1,
         "bronze": 0,
-        "gameMakerPoints": 14410,
-        "wins": 16,
-        "losses": 19,
-        "winRate": 46,
-        "pointsEarned": 657,
-        "pointsAgainst": 677,
-        "pointDifferential": -1.5,
+        "gameMakerPoints": 12434,
+        "wins": 14,
+        "losses": 13,
+        "winRate": 52,
+        "pointsEarned": 510,
+        "pointsAgainst": 514,
+        "pointDifferential": -0.4,
         "move": {
           "dir": "down",
           "places": 2
@@ -574,7 +553,7 @@
       },
       {
         "id": "preston-langlois",
-        "rank": 12,
+        "rank": 11,
         "name": "Preston Langlois",
         "points": 990,
         "gold": 0,
@@ -595,7 +574,7 @@
       },
       {
         "id": "michael-fan",
-        "rank": 13,
+        "rank": 12,
         "name": "Michael Fan",
         "points": 810,
         "gold": 0,
@@ -615,29 +594,8 @@
         "photoUrl": null
       },
       {
-        "id": "sean-liston",
-        "rank": 14,
-        "name": "Sean Liston",
-        "points": 810,
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0,
-        "gameMakerPoints": 16551,
-        "wins": 19,
-        "losses": 30,
-        "winRate": 39,
-        "pointsEarned": 903,
-        "pointsAgainst": 950,
-        "pointDifferential": -2.5,
-        "move": {
-          "dir": "up",
-          "places": 2
-        },
-        "photoUrl": "https://pbgm-app.b-cdn.net/profile-images/4c367c1d-91bb-45ad-a881-a681422d61d1/24dea6f2-9886-4642-a444-a94ebdcbc0d3.jpg"
-      },
-      {
         "id": "derek-dallas",
-        "rank": 15,
+        "rank": 13,
         "name": "Derek Dallas",
         "points": 780,
         "gold": 0,
@@ -652,13 +610,34 @@
         "pointDifferential": 0.6,
         "move": {
           "dir": "down",
-          "places": 3
+          "places": 2
         },
         "photoUrl": null
       },
       {
+        "id": "sean-liston",
+        "rank": 14,
+        "name": "Sean Liston",
+        "points": 770,
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0,
+        "gameMakerPoints": 14477,
+        "wins": 17,
+        "losses": 24,
+        "winRate": 41,
+        "pointsEarned": 760,
+        "pointsAgainst": 799,
+        "pointDifferential": -2.5,
+        "move": {
+          "dir": "none",
+          "places": 0
+        },
+        "photoUrl": "https://pbgm-app.b-cdn.net/profile-images/4c367c1d-91bb-45ad-a881-a681422d61d1/24dea6f2-9886-4642-a444-a94ebdcbc0d3.jpg"
+      },
+      {
         "id": "brett-mell",
-        "rank": 16,
+        "rank": 15,
         "name": "Brett Mell",
         "points": 750,
         "gold": 0,
@@ -679,7 +658,7 @@
       },
       {
         "id": "john-tuason",
-        "rank": 17,
+        "rank": 16,
         "name": "John Tuason",
         "points": 725,
         "gold": 0,
@@ -697,6 +676,27 @@
           "places": 0
         },
         "photoUrl": null
+      },
+      {
+        "id": "aniket-sharma",
+        "rank": 17,
+        "name": "Aniket Sharma",
+        "points": 500,
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0,
+        "gameMakerPoints": 3936,
+        "wins": 5,
+        "losses": 3,
+        "winRate": 63,
+        "pointsEarned": 149,
+        "pointsAgainst": 123,
+        "pointDifferential": 9.6,
+        "move": {
+          "dir": "none",
+          "places": 0
+        },
+        "photoUrl": "https://pbgm-app.b-cdn.net/profile-images/4aa801cd-26a8-4acb-a259-5ea9f0f69f84/2069f8d2-a36d-41c4-b1c9-4f300a0675db.jpg"
       },
       {
         "id": "jon-richert",
@@ -736,7 +736,7 @@
         "pointDifferential": 4.8,
         "move": {
           "dir": "down",
-          "places": 1
+          "places": 2
         },
         "photoUrl": null
       },
@@ -757,7 +757,7 @@
         "pointDifferential": -3.1,
         "move": {
           "dir": "down",
-          "places": 1
+          "places": 2
         },
         "photoUrl": null
       },
@@ -778,55 +778,13 @@
         "pointDifferential": -3.3,
         "move": {
           "dir": "down",
-          "places": 1
-        },
-        "photoUrl": null
-      },
-      {
-        "id": "dan-green",
-        "rank": 22,
-        "name": "Dan Green",
-        "points": 175,
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0,
-        "gameMakerPoints": 2997,
-        "wins": 4,
-        "losses": 4,
-        "winRate": 50,
-        "pointsEarned": 152,
-        "pointsAgainst": 148,
-        "pointDifferential": 1.3,
-        "move": {
-          "dir": "down",
           "places": 2
         },
         "photoUrl": null
       },
       {
-        "id": "chris-goff",
-        "rank": 23,
-        "name": "Chris Goff",
-        "points": 125,
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0,
-        "gameMakerPoints": 2833,
-        "wins": 4,
-        "losses": 4,
-        "winRate": 50,
-        "pointsEarned": 143,
-        "pointsAgainst": 162,
-        "pointDifferential": -6.2,
-        "move": {
-          "dir": "down",
-          "places": 1
-        },
-        "photoUrl": null
-      },
-      {
         "id": "dev-newsome",
-        "rank": 24,
+        "rank": 22,
         "name": "Dev Newsome",
         "points": 125,
         "gold": 0,
@@ -841,13 +799,13 @@
         "pointDifferential": -1.7,
         "move": {
           "dir": "down",
-          "places": 1
+          "places": 2
         },
         "photoUrl": null
       },
       {
         "id": "jon-harris",
-        "rank": 25,
+        "rank": 23,
         "name": "Jon Harris",
         "points": 125,
         "gold": 0,
@@ -862,13 +820,13 @@
         "pointDifferential": 8.4,
         "move": {
           "dir": "down",
-          "places": 1
+          "places": 2
         },
         "photoUrl": null
       },
       {
         "id": "daton-rippley",
-        "rank": 26,
+        "rank": 24,
         "name": "Daton Rippley",
         "points": 100,
         "gold": 0,
@@ -882,14 +840,14 @@
         "pointsAgainst": 348,
         "pointDifferential": -5.9,
         "move": {
-          "dir": "up",
-          "places": 1
+          "dir": "none",
+          "places": 0
         },
         "photoUrl": null
       },
       {
         "id": "kevin-folkl",
-        "rank": 27,
+        "rank": 25,
         "name": "Kevin Folkl",
         "points": 100,
         "gold": 0,
@@ -904,13 +862,13 @@
         "pointDifferential": -2.5,
         "move": {
           "dir": "down",
-          "places": 1
+          "places": 2
         },
         "photoUrl": null
       },
       {
         "id": "rick-phung",
-        "rank": 28,
+        "rank": 26,
         "name": "Rick Phung",
         "points": 90,
         "gold": 0,
@@ -925,55 +883,13 @@
         "pointDifferential": -10.5,
         "move": {
           "dir": "down",
-          "places": 2
-        },
-        "photoUrl": null
-      },
-      {
-        "id": "ryan-niedermayer",
-        "rank": 29,
-        "name": "Ryan Niedermayer",
-        "points": 80,
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0,
-        "gameMakerPoints": 2425,
-        "wins": 3,
-        "losses": 5,
-        "winRate": 38,
-        "pointsEarned": 152,
-        "pointsAgainst": 156,
-        "pointDifferential": -1.3,
-        "move": {
-          "dir": "down",
-          "places": 2
-        },
-        "photoUrl": null
-      },
-      {
-        "id": "mike-scibona",
-        "rank": 30,
-        "name": "Mike Scibona",
-        "points": 60,
-        "gold": 0,
-        "silver": 0,
-        "bronze": 0,
-        "gameMakerPoints": 2204,
-        "wins": 3,
-        "losses": 5,
-        "winRate": 38,
-        "pointsEarned": 147,
-        "pointsAgainst": 163,
-        "pointDifferential": -5.2,
-        "move": {
-          "dir": "down",
-          "places": 1
+          "places": 3
         },
         "photoUrl": null
       },
       {
         "id": "shiva-garimella",
-        "rank": 31,
+        "rank": 27,
         "name": "Shiva Garimella",
         "points": 60,
         "gold": 0,
@@ -988,13 +904,13 @@
         "pointDifferential": -10.7,
         "move": {
           "dir": "down",
-          "places": 1
+          "places": 2
         },
         "photoUrl": null
       },
       {
         "id": "matt-goodwin",
-        "rank": 32,
+        "rank": 28,
         "name": "Matt Goodwin",
         "points": 30,
         "gold": 0,
@@ -1009,13 +925,13 @@
         "pointDifferential": -12.8,
         "move": {
           "dir": "down",
-          "places": 1
+          "places": 2
         },
         "photoUrl": null
       },
       {
         "id": "steven-benedict",
-        "rank": 33,
+        "rank": 29,
         "name": "Steven Benedict",
         "points": 30,
         "gold": 0,
@@ -1036,7 +952,7 @@
       },
       {
         "id": "brad-donley",
-        "rank": 34,
+        "rank": 30,
         "name": "Brad Donley",
         "points": 15,
         "gold": 0,
@@ -1057,7 +973,7 @@
       },
       {
         "id": "farhad-saifuddin",
-        "rank": 35,
+        "rank": 31,
         "name": "Farhad Saifuddin",
         "points": 15,
         "gold": 0,
@@ -1072,7 +988,7 @@
         "pointDifferential": -4.7,
         "move": {
           "dir": "down",
-          "places": 2
+          "places": 3
         },
         "photoUrl": null
       }
@@ -2893,94 +2809,86 @@
       "id": "tobi-ola",
       "name": "Tobi Ola",
       "seed": 1,
-      "past60Days": 7725,
+      "past60Days": 6975,
       "allTime": 12300,
       "dupr": 4.525
     },
     {
-      "id": "brian-romine",
-      "name": "Brian Romine",
-      "seed": 2,
-      "past60Days": 3540,
-      "allTime": 6335,
-      "dupr": 4.388
-    },
-    {
       "id": "garrett-hallemeier",
       "name": "Garrett Hallemeier",
-      "seed": 3,
+      "seed": 2,
       "past60Days": 2500,
       "allTime": 6375,
       "dupr": 4.597
     },
     {
+      "id": "brian-romine",
+      "name": "Brian Romine",
+      "seed": 3,
+      "past60Days": 2490,
+      "allTime": 6335,
+      "dupr": 4.388
+    },
+    {
       "id": "mat-sevilla",
       "name": "Mat Sevilla",
       "seed": 4,
-      "past60Days": 2430,
+      "past60Days": 2180,
       "allTime": 2685,
       "dupr": 4.476
     },
     {
-      "id": "otto-may",
-      "name": "Otto May",
-      "seed": 5,
-      "past60Days": 2300,
-      "allTime": 2300,
-      "dupr": 4.217
-    },
-    {
       "id": "john-paden",
       "name": "John Paden",
-      "seed": 6,
+      "seed": 5,
       "past60Days": 2100,
       "allTime": 4907,
       "dupr": 4.577
     },
     {
-      "id": "aniket-sharma",
-      "name": "Aniket Sharma",
-      "seed": 7,
-      "past60Days": 2000,
-      "allTime": 2800,
-      "dupr": 4.633
+      "id": "otto-may",
+      "name": "Otto May",
+      "seed": 6,
+      "past60Days": 1950,
+      "allTime": 2300,
+      "dupr": 4.217
     },
     {
       "id": "michael-randle",
       "name": "Michael Randle",
-      "seed": 8,
+      "seed": 7,
       "past60Days": 1715,
       "allTime": 1775,
       "dupr": 4.314
     },
     {
-      "id": "matt-fleming",
-      "name": "Matt Fleming",
-      "seed": 9,
-      "past60Days": 1700,
-      "allTime": 1795,
-      "dupr": 4.303
-    },
-    {
       "id": "tyler-mckenna",
       "name": "Tyler McKenna",
-      "seed": 10,
+      "seed": 8,
       "past60Days": 1500,
       "allTime": 1500,
       "dupr": 4.822
     },
     {
+      "id": "matt-fleming",
+      "name": "Matt Fleming",
+      "seed": 9,
+      "past60Days": 1200,
+      "allTime": 1795,
+      "dupr": 4.303
+    },
+    {
       "id": "jarrett-menary",
       "name": "Jarrett Menary",
-      "seed": 11,
-      "past60Days": 1070,
+      "seed": 10,
+      "past60Days": 1040,
       "allTime": 1082,
       "dupr": 4.112
     },
     {
       "id": "preston-langlois",
       "name": "Preston Langlois",
-      "seed": 12,
+      "seed": 11,
       "past60Days": 990,
       "allTime": 1340,
       "dupr": 4.076
@@ -2988,31 +2896,31 @@
     {
       "id": "michael-fan",
       "name": "Michael Fan",
-      "seed": 13,
+      "seed": 12,
       "past60Days": 810,
       "allTime": 2635,
       "dupr": 4.28
     },
     {
-      "id": "sean-liston",
-      "name": "Sean Liston",
-      "seed": 14,
-      "past60Days": 810,
-      "allTime": 3280,
-      "dupr": 4.019
-    },
-    {
       "id": "derek-dallas",
       "name": "Derek Dallas",
-      "seed": 15,
+      "seed": 13,
       "past60Days": 780,
       "allTime": 860,
       "dupr": 4.142
     },
     {
+      "id": "sean-liston",
+      "name": "Sean Liston",
+      "seed": 14,
+      "past60Days": 770,
+      "allTime": 3280,
+      "dupr": 4.019
+    },
+    {
       "id": "brett-mell",
       "name": "Brett Mell",
-      "seed": 16,
+      "seed": 15,
       "past60Days": 750,
       "allTime": 2150,
       "dupr": 4.841
@@ -3020,10 +2928,18 @@
     {
       "id": "john-tuason",
       "name": "John Tuason",
-      "seed": 17,
+      "seed": 16,
       "past60Days": 725,
       "allTime": 1075,
       "dupr": 4.122
+    },
+    {
+      "id": "aniket-sharma",
+      "name": "Aniket Sharma",
+      "seed": 17,
+      "past60Days": 500,
+      "allTime": 2800,
+      "dupr": 4.633
     },
     {
       "id": "jon-richert",
@@ -3058,33 +2974,17 @@
       "dupr": 4.504
     },
     {
-      "id": "dan-green",
-      "name": "Dan Green",
-      "seed": 22,
-      "past60Days": 175,
-      "allTime": 175,
-      "dupr": 4.398
-    },
-    {
       "id": "dev-newsome",
       "name": "Dev Newsome",
-      "seed": 23,
+      "seed": 22,
       "past60Days": 125,
       "allTime": 955,
       "dupr": 4.663
     },
     {
-      "id": "chris-goff",
-      "name": "Chris Goff",
-      "seed": 24,
-      "past60Days": 125,
-      "allTime": 125,
-      "dupr": 4.445
-    },
-    {
       "id": "jon-harris",
       "name": "Jon Harris",
-      "seed": 25,
+      "seed": 23,
       "past60Days": 125,
       "allTime": 2925,
       "dupr": 4.391
@@ -3092,7 +2992,7 @@
     {
       "id": "daton-rippley",
       "name": "Daton Rippley",
-      "seed": 26,
+      "seed": 24,
       "past60Days": 100,
       "allTime": 100,
       "dupr": 4.289
@@ -3100,7 +3000,7 @@
     {
       "id": "kevin-folkl",
       "name": "Kevin Folkl",
-      "seed": 27,
+      "seed": 25,
       "past60Days": 100,
       "allTime": 100,
       "dupr": 4.05
@@ -3108,31 +3008,15 @@
     {
       "id": "rick-phung",
       "name": "Rick Phung",
-      "seed": 28,
+      "seed": 26,
       "past60Days": 90,
       "allTime": 90,
       "dupr": 2
     },
     {
-      "id": "ryan-niedermayer",
-      "name": "Ryan Niedermayer",
-      "seed": 29,
-      "past60Days": 80,
-      "allTime": 95,
-      "dupr": 4.202
-    },
-    {
-      "id": "mike-scibona",
-      "name": "Mike Scibona",
-      "seed": 30,
-      "past60Days": 60,
-      "allTime": 580,
-      "dupr": 4.392
-    },
-    {
       "id": "shiva-garimella",
       "name": "Shiva Garimella",
-      "seed": 31,
+      "seed": 27,
       "past60Days": 60,
       "allTime": 155,
       "dupr": 4.106
@@ -3140,7 +3024,7 @@
     {
       "id": "steven-benedict",
       "name": "Steven Benedict",
-      "seed": 32,
+      "seed": 28,
       "past60Days": 30,
       "allTime": 280,
       "dupr": 4.433
@@ -3148,7 +3032,7 @@
     {
       "id": "matt-goodwin",
       "name": "Matt Goodwin",
-      "seed": 33,
+      "seed": 29,
       "past60Days": 30,
       "allTime": 30,
       "dupr": 4.242
@@ -3156,7 +3040,7 @@
     {
       "id": "farhad-saifuddin",
       "name": "Farhad Saifuddin",
-      "seed": 34,
+      "seed": 30,
       "past60Days": 15,
       "allTime": 15,
       "dupr": 4.304
@@ -3164,7 +3048,7 @@
     {
       "id": "brad-donley",
       "name": "Brad Donley",
-      "seed": 35,
+      "seed": 31,
       "past60Days": 15,
       "allTime": 15,
       "dupr": 4.246
@@ -3172,7 +3056,7 @@
     {
       "id": "jason-rule",
       "name": "Jason Rule",
-      "seed": 36,
+      "seed": 32,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 5.12
@@ -3180,7 +3064,7 @@
     {
       "id": "kyle-laramie",
       "name": "Kyle Laramie",
-      "seed": 37,
+      "seed": 33,
       "past60Days": 0,
       "allTime": 750,
       "dupr": 5.033
@@ -3188,7 +3072,7 @@
     {
       "id": "chase-blickhan",
       "name": "Chase Blickhan",
-      "seed": 38,
+      "seed": 34,
       "past60Days": 0,
       "allTime": 3725,
       "dupr": 4.931
@@ -3196,7 +3080,7 @@
     {
       "id": "preston-behlmann",
       "name": "Preston Behlmann",
-      "seed": 39,
+      "seed": 35,
       "past60Days": 0,
       "allTime": 2275,
       "dupr": 4.698
@@ -3204,7 +3088,7 @@
     {
       "id": "brooks-toth",
       "name": "Brooks Toth",
-      "seed": 40,
+      "seed": 36,
       "past60Days": 0,
       "allTime": 30,
       "dupr": 4.644
@@ -3212,23 +3096,47 @@
     {
       "id": "dominic-williams",
       "name": "Dominic Williams",
-      "seed": 41,
+      "seed": 37,
       "past60Days": 0,
       "allTime": 300,
       "dupr": 4.553
     },
     {
+      "id": "chris-goff",
+      "name": "Chris Goff",
+      "seed": 38,
+      "past60Days": 0,
+      "allTime": 125,
+      "dupr": 4.445
+    },
+    {
       "id": "matt-landolt",
       "name": "Matt Landolt",
-      "seed": 42,
+      "seed": 39,
       "past60Days": 0,
       "allTime": 250,
       "dupr": 4.423
     },
     {
+      "id": "dan-green",
+      "name": "Dan Green",
+      "seed": 40,
+      "past60Days": 0,
+      "allTime": 175,
+      "dupr": 4.398
+    },
+    {
+      "id": "mike-scibona",
+      "name": "Mike Scibona",
+      "seed": 41,
+      "past60Days": 0,
+      "allTime": 580,
+      "dupr": 4.392
+    },
+    {
       "id": "josh-wilson",
       "name": "Josh Wilson",
-      "seed": 43,
+      "seed": 42,
       "past60Days": 0,
       "allTime": 0,
       "dupr": 4.386
@@ -3236,7 +3144,7 @@
     {
       "id": "austin-lin",
       "name": "Austin Lin",
-      "seed": 44,
+      "seed": 43,
       "past60Days": 0,
       "allTime": 160,
       "dupr": 4.33
@@ -3244,7 +3152,7 @@
     {
       "id": "orlando-paez",
       "name": "Orlando Paez",
-      "seed": 45,
+      "seed": 44,
       "past60Days": 0,
       "allTime": 760,
       "dupr": 4.294
@@ -3252,7 +3160,7 @@
     {
       "id": "james-brown",
       "name": "James Brown",
-      "seed": 46,
+      "seed": 45,
       "past60Days": 0,
       "allTime": 500,
       "dupr": 4.292
@@ -3260,7 +3168,7 @@
     {
       "id": "kevin-reque",
       "name": "Kevin Reque",
-      "seed": 47,
+      "seed": 46,
       "past60Days": 0,
       "allTime": 165,
       "dupr": 4.274
@@ -3268,7 +3176,7 @@
     {
       "id": "bekah-ola",
       "name": "Bekah Ola",
-      "seed": 48,
+      "seed": 47,
       "past60Days": 0,
       "allTime": 80,
       "dupr": 4.248
@@ -3276,7 +3184,7 @@
     {
       "id": "matthew-hultman",
       "name": "Matthew Hultman",
-      "seed": 49,
+      "seed": 48,
       "past60Days": 0,
       "allTime": 20,
       "dupr": 4.245
@@ -3284,10 +3192,18 @@
     {
       "id": "jeff-ross",
       "name": "Jeff Ross",
-      "seed": 50,
+      "seed": 49,
       "past60Days": 0,
       "allTime": 750,
       "dupr": 4.226
+    },
+    {
+      "id": "ryan-niedermayer",
+      "name": "Ryan Niedermayer",
+      "seed": 50,
+      "past60Days": 0,
+      "allTime": 95,
+      "dupr": 4.202
     },
     {
       "id": "sharan-tej-kodumuru",
@@ -3441,10 +3357,11 @@
         "date": "2026-12-17",
         "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2294461?resId=62907435",
         "gameMakerUrl": null,
-        "registeredPlayerCount": 4,
+        "registeredPlayerCount": 5,
         "registeredPlayerIds": [
           "aniket-sharma",
           "brad-donley",
+          "michael-randle",
           "preston-langlois",
           "tobi-ola"
         ],
