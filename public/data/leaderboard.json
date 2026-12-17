@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-16T21:44:34.771Z",
+  "scrapedAt": "2026-12-17T21:13:10.945Z",
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS3d2RVZh7OT4-wHFWvaTe0CnT3eSH-1rwGxLNyBURh8IZLThRAMXx5pd56XF6AURpWm1cDSsuhsQDj/pubhtml",
   "views": {
     "current-month": [
@@ -3357,7 +3357,7 @@
         "date": "2026-12-17",
         "courtReserveUrl": "https://mobileapp.courtreserve.com/Online/Events/Details/10117/2294461?resId=62907435",
         "gameMakerUrl": null,
-        "registeredPlayerCount": 6,
+        "registeredPlayerCount": 7,
         "registeredPlayerIds": [
           "andrew-lee",
           "aniket-sharma",
@@ -3366,7 +3366,9 @@
           "preston-langlois",
           "tobi-ola"
         ],
-        "unmatchedRegistrantNames": []
+        "unmatchedRegistrantNames": [
+          "Alan W."
+        ]
       }
     ],
     "past": [
