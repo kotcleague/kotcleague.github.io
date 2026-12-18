@@ -1,8 +1,6 @@
 name: Scrape League Data
 
 on:
-  schedule:
-    - cron: "17 * * * *" # Hourly at 17 minutes past (UTC), avoiding peak scheduler load
   workflow_dispatch: # Manual trigger
 
 permissions:
